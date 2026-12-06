@@ -3,7 +3,7 @@ module github.com/kyouraku88/go-radarr
 go 1.26
 
 require (
-	github.com/go-resty/resty/v2 v2.17.0
+	github.com/go-resty/resty/v2 v2.17.2
 	github.com/stretchr/testify v1.10.0
 )
 
