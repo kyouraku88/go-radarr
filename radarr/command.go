@@ -89,9 +89,9 @@ type ManualImportCommandFile struct {
 
 // manualImportCommandRequest is the body for a ManualImport command.
 type manualImportCommandRequest struct {
-	Name       string                     `json:"name"`
-	Files      []ManualImportCommandFile  `json:"files"`
-	ImportMode string                     `json:"importMode,omitempty"`
+	Name       string                    `json:"name"`
+	Files      []ManualImportCommandFile `json:"files"`
+	ImportMode string                    `json:"importMode,omitempty"`
 }
 
 // CommandRecord represents a queued or completed Radarr command.

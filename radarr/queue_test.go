@@ -152,7 +152,9 @@ func TestQueueService_ListWithPagination_EarlyStop(t *testing.T) {
 
 	c := newTestClient(t, mux)
 
-	for range c.Queue.ListWithPagination(t.Context(), radarr.WithQueuePageSize(2)) {
+	for _, err := range c.Queue.ListWithPagination(t.Context(), radarr.WithQueuePageSize(2)) {
+		require.NoError(t, err)
+
 		break // stop after first page
 	}
 
